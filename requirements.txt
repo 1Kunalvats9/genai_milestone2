@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+faiss-cpu
+beautifulsoup4
+requests
+python-dotenv
+sentence-transformers
+ddgs
+streamlit
